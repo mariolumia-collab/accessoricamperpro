@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AccessoriCamperPro — Guide, Recensioni & Offerte</title>
+  <meta name="description" content="AccessoriCamperPro - guide pratiche, recensioni e offerte su accessori per camper. Contenuti aggiornati automaticamente.">
+  <meta name="theme-color" content="#0d9488">
+  <link rel="icon" href="/assets/favicon.svg">
+  <style>
+    :root{
+      --accent:#0d9488;--muted:#6b7280;--bg:#f7faf9;--card:#ffffff;
+      --maxw:1100px;--radius:14px
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); color:#0f172a}
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#06b6d4);color:white;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px}
+    nav a{margin-left:12px;color:var(--muted);text-decoration:none}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:center;margin-bottom:22px}
+    .card{background:var(--card);padding:20px;border-radius:var(--radius);box-shadow:0 6px 20px rgba(2,6,23,.06)}
+    h1{margin:0 0 8px;font-size:26px}
+    .subtitle{color:var(--muted);font-size:15px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:18px}
+    .product{border-radius:12px;padding:12px;background:linear-gradient(180deg,rgba(255,255,255,1),rgba(245,250,249,1));box-shadow:0 4px 14px rgba(2,6,23,.04)}
+    .product h3{font-size:16px;margin:0 0 6px}
+    .meta{color:var(--muted);font-size:13px;margin-bottom:8px}
+    .cta{display:inline-block;background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none}
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px;padding-bottom:40px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.brand .logo{width:46px;height:46px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">AC</div>
+        <div>
+          <div style="font-weight:700;font-size:18px">AccessoriCamperPro</div>
+          <div class="subtitle">Guide aggiornate automaticamente • Affiliazioni & Sponsor</div>
+        </div>
+      </div>
+      <nav>
+        <a href="/index.html">Home</a>
+        <a href="/articles/index.html">Articoli</a>
+        <a href="#newsletter">Newsletter</a>
+      </nav>
+    </header>
+
+    <section class="hero card">
+      <div>
+        <h1>Accessori per camper che funzionano davvero</h1>
+        <p class="subtitle">Guide, confronti e offerte aggiornate automaticamente ogni settimana. Scopri prodotti testati e link alle migliori offerte.</p>
+        <p style="margin-top:14px;"><a class="cta" href="/articles/index.html">Scopri gli articoli</a></p>
+        <div style="margin-top:12px;color:var(--muted);font-size:13px">Aggiornato: 18 September 2025</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px;justify-content:center">
+        <div class="card" style="text-align:center;padding:14px">
+          <div style="font-weight:700">Iscriviti alla newsletter</div>
+          <p class="meta">Ricevi offerte e nuove guide ogni settimana</p>
+          <form id="newsletter-form">
+            <input id="email" name="email" placeholder="La tua email" style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef0;margin-bottom:8px"/><br>
+            <button class="cta" type="submit">Iscriviti</button>
+          </form>
+        </div>
+        <div class="card" style="text-align:center;padding:12px">
+          <div style="font-weight:700">Offerta in evidenza</div>
+          <p class="meta">Power station 500W — Sconto 12%</p>
+          <a class="cta" href="#" id="featured-buy">Compra ora</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin:0 0 6px">Articoli principali</h2>
+      <div class="grid" id="articles-grid">
+        <!-- Product / article cards injected here -->
+      </div>
+    </section>
+
+    <footer>
+      © AccessoriCamperPro — Contenuti generati automaticamente. Affiliazioni incluse.
+    </footer>
+  </div>
+
+  <script>
+    // Minimal client-side templating: populate articles list (static fallback)
+    const articles = [
+      {"title": "Top 10 Accessori Camper 2025", "excerpt": "La lista definitiva per ogni budget", "url": "/articles/article-top10.html"},
+      {"title": "Guida all\u2019energia solare per camper", "excerpt": "Pannelli, batterie e installazione passo-passo", "url": "/articles/article-solar.html"},
+      {"title": "Accessori per viaggi lunghi", "excerpt": "Comfort, sicurezza e praticit\u00e0 per lunghi spostamenti", "url": "/articles/article-longtrip.html"},
+      {"title": "Migliori tende e sistemi esterni", "excerpt": "Soluzioni per ombra e protezione dal vento", "url": "/articles/article-tents.html"},
+      {"title": "Kit manutenzione e sicurezza", "excerpt": "Gli strumenti essenziali sempre a bordo", "url": "/articles/article-kit.html"},
+      {"title": "Cucina in camper: soluzioni smart", "excerpt": "Dalle piastre portatili a organizzatori salvaspazio", "url": "/articles/article-kitchen.html"},
+      {"title": "Viaggiare in inverno: anti-freddo", "excerpt": "Stufe, isolanti e consigli per basse temperature", "url": "/articles/article-winter.html"},
+      {"title": "Gestione acqua e doccia in camper", "excerpt": "Serbatoi, filtri e sistemi portatili", "url": "/articles/article-water.html"},
+      {"title": "Tecnologia e connettivit\u00e0 in camper", "excerpt": "Router 4G, antenne e soluzioni internet on-the-go", "url": "/articles/article-tech.html"},
+      {"title": "Accessori economici e utili", "excerpt": "Gadget sotto i 30\u20ac che fanno la differenza", "url": "/articles/article-budget.html"}
+    ];
+    const grid = document.getElementById('articles-grid');
+    articles.forEach(a => {
+      const div = document.createElement('div');
+      div.className = 'product';
+      div.innerHTML = `<h3>${a.title}</h3><div class="meta">${a.excerpt}</div><a class="cta" href="${a.url}">Leggi</a>`;
+      grid.appendChild(div);
+    });
+
+    // Newsletter submit -> webhook (replace with your Zapier webhook)
+    document.getElementById('newsletter-form').addEventListener('submit', async (e)=>{
+      e.preventDefault();
+      const email = document.getElementById('email').value;
+      if(!email) return alert('Inserisci una email valida');
+      await fetch('https://hooks.zapier.com/hooks/catch/XXXXX/YYYYY', {
+        method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({email})
+      });
+      alert('Grazie! Controlla la tua email per conferma.');
+      document.getElementById('email').value = '';
+    });
+
+    // Affiliate injector (placeholder tag)
+    window.AFFILIATE_TAG = 'accessoricamp-21';
+    document.getElementById('featured-buy').addEventListener('click', (e)=>{
+      e.preventDefault();
+      const url = 'https://www.amazon.it/dp/B00EXAMPLE?tag=' + window.AFFILIATE_TAG;
+      window.open(url,'_blank');
+    });
+  </script>
+</body>
+</html>
